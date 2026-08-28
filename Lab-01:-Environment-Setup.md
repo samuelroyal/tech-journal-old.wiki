@@ -4,11 +4,11 @@ Configure a pfSense firewall to properly allow DNS resolving, ICMP, and HTTP/HTT
 
 # Important information
 
-pfSense version: 2.7.2-RELEASE (based on FreeBSD 14.0-CURRENT)
-Windows version: Windows Server 2022 Build 20348.fe_release.210507-1500 (based on Windows 10 21H2)
+- pfSense version: 2.7.2-RELEASE (based on FreeBSD 14.0-CURRENT)
+- Windows version: Windows Server 2022 Build 20348.fe_release.210507-1500 (based on Windows 10 21H2)
 
-https://docs.netgate.com/pfsense/en/latest/troubleshooting/connectivity.html
-https://docs.netgate.com/pfsense/en/latest/troubleshooting/dns.html
+- https://docs.netgate.com/pfsense/en/latest/troubleshooting/connectivity.html
+- https://docs.netgate.com/pfsense/en/latest/troubleshooting/dns.html
 
 # Issues encountered
 
